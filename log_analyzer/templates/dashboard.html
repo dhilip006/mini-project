@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Welcome to Dashboard</h2>
+
+<form method="post">
+    <textarea name="log" placeholder="Paste system logs here..." required></textarea>
+    <button>Analyze Log</button>
+</form>
+
+<h3>{{ result }}</h3>
+
+<a href="/logout">Logout</a>
+</body>
+</html>

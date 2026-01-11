@@ -1,0 +1,41 @@
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: Arial;
+    text-align: center;
+}
+
+form {
+    background: #020617;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea, select, button {
+    width: 90%;
+    margin: 10px;
+    padding: 10px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid white;
+    padding: 10px;
+}
